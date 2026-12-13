@@ -22,7 +22,21 @@ button{width:20%;padding:12px;border:none;border-radius:10px;background:#00ffcc;
 <button onclick="ask()">Bhejo</button>
 
 <script>
-const API_KEY = "YAHAN_APNI_NAYI_KEY_LIKHO";
+const API_KEY = https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContentcurl "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent" \
+  -H 'Content-Type: application/json' \
+  -H 'X-goog-api-key: AQ.Ab8RN6J3uqtY_a-ZQtGhEFndq-PU9yn6Tp-5-Fp85XwG1NaSgg' \
+  -X POST \
+  -d '{
+    "contents": [
+      {
+        "parts": [
+          {
+            "text": "Explain how AI works in a few words"
+          }
+        ]
+      }
+    ]
+  }'
 
 async function ask(){
   let input = document.getElementById("q");
